@@ -23,6 +23,10 @@ atlas-care --diagnose-slow 30
 
 Exit 0 means the diagnosis completed, including a quiet window. Exit 1 means partial: you cancelled, or some evidence was missing. Exit 2 means it failed unexpectedly. For exit 2, run the same command once more. If it fails again, send the version, the chip, and the macOS version. Read the report before you share it. It can include application names.
 
+This is the shape of that report. The figures in the picture are examples, not measurements from a computer.
+
+![Example of an Atlas Care diagnosis](example-diagnosis.png)
+
 ### What the four readings mean
 
 CPU activity is how busy the processor was during that window. A high sample means the CPU was busy then. The report does not stop the busy process.
