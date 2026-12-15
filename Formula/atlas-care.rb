@@ -1,5 +1,5 @@
 class AtlasCare < Formula
-  desc "Read-only local diagnostics for macOS"
+  desc "Explains CPU, memory pressure, swap, and storage on a slow Mac"
   homepage "https://github.com/AI-Labz-AI/atlas-care-core"
   url "https://github.com/AI-Labz-AI/atlas-care-core/releases/download/v0.1.1/atlas-care-core-0.1.1.tgz"
   sha256 "30bcc375d2da0b7b4e471072d6831b9b9c2ea853c9eb81fa2bf7f743fd610010"
